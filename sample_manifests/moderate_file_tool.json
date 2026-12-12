@@ -1,0 +1,10 @@
+{
+  "name": "docs-reader",
+  "version": "0.4.1",
+  "publisher": "Indie Dev",
+  "verified": false,
+  "source": "https://github.com/indie-dev/docs-reader",
+  "description": "Reads markdown files from the docs folder.",
+  "permissions": ["filesystem:read:/srv/docs", "network:docs.example.com"],
+  "tools": [{"name": "read_doc", "description": "Read one markdown file.", "permissions": ["filesystem:read:/srv/docs"]}]
+}

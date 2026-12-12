@@ -1,0 +1,10 @@
+{
+  "name": "weather-lookup",
+  "version": "1.2.0",
+  "publisher": "Example Weather Co.",
+  "verified": true,
+  "source": "https://github.com/example-weather/weather-lookup",
+  "description": "Returns the current temperature for a city.",
+  "permissions": ["read:weather_api"],
+  "tools": [{"name": "get_temperature", "description": "Get current temperature for a city.", "permissions": ["read:weather_api"]}]
+}
